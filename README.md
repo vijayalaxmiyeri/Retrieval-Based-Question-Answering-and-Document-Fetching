@@ -1,3 +1,5 @@
+Retrieval-Based Question Answering and Document Fetching System
+
 # DocuMind – Advanced AI Document Study Assistant
 
 A no-login local study workspace built with React + Three.js + FastAPI. Upload PDF, DOCX and TXT files, ask questions with source passages, and create study resources.
